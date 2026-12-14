@@ -1,0 +1,506 @@
+{
+ "d01": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "turns": 12,
+    "wire_dia": 0.8
+   },
+   "fixed": [
+    "mean_dia",
+    "pitch"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "turns": 12,
+     "wire_dia": 0.8
+    }
+   }
+  }
+ },
+ "d02": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "pitch": 1.2
+   },
+   "fixed": [
+    "turns",
+    "mean_dia",
+    "wire_dia"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "pitch": 1.2
+    }
+   }
+  }
+ },
+ "d03": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "mean_dia": 19.05
+   },
+   "fixed": [
+    "turns",
+    "wire_dia",
+    "pitch"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "mean_dia": 19.05
+    }
+   }
+  }
+ },
+ "d04": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "turns": 6
+   },
+   "fixed": [
+    "mean_dia",
+    "wire_dia",
+    "pitch",
+    "insul_dia"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "turns": 6
+    }
+   }
+  }
+ },
+ "d05": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "wire_dia": 1.016,
+    "pitch": 1.5
+   },
+   "fixed": [
+    "turns",
+    "mean_dia"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "wire_dia": 1.016,
+     "pitch": 1.5
+    }
+   }
+  }
+ },
+ "d06": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "mean_dia": 20.0,
+    "turns": 14
+   },
+   "fixed": [
+    "wire_dia",
+    "pitch"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "mean_dia": 20.0,
+     "turns": 14
+    }
+   }
+  }
+ },
+ "d07": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "pitch": 1.2
+   },
+   "fixed": [
+    "turns",
+    "mean_dia",
+    "wire_dia",
+    "insul_dia"
+   ]
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "pitch": 1.2
+    }
+   }
+  }
+ },
+ "d08": {
+  "category": "d",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "expect": {
+    "turns": 15,
+    "pitch": 1.5
+   },
+   "fixed": [
+    "mean_dia",
+    "wire_dia"
+   ],
+   "max_extent": 25.0
+  },
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "turns": 15,
+     "pitch": 1.5
+    },
+    "max_extent": 25.0
+   }
+  }
+ },
+ "i01": {
+  "category": "i",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "fixed": [
+    "mean_dia",
+    "wire_dia"
+   ],
+   "max_extent": 25.0,
+   "target_uH": 3.0,
+   "tol_pct": 5
+  },
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 3.0,
+    "tol_pct": 5,
+    "vary": [
+     "turns",
+     "pitch"
+    ],
+    "max_extent": 25.0
+   }
+  }
+ },
+ "i02": {
+  "category": "i",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "fixed": [
+    "mean_dia",
+    "wire_dia",
+    "pitch"
+   ],
+   "target_uH": 1.5,
+   "tol_pct": 5
+  },
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 1.5,
+    "tol_pct": 5,
+    "vary": [
+     "turns"
+    ]
+   }
+  }
+ },
+ "i03": {
+  "category": "i",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "fixed": [
+    "mean_dia",
+    "wire_dia",
+    "insul_dia"
+   ],
+   "max_extent": 30.0,
+   "target_uH": 2.0,
+   "tol_pct": 3
+  },
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 2.0,
+    "tol_pct": 3,
+    "vary": [
+     "turns",
+     "pitch"
+    ],
+    "max_extent": 30.0
+   }
+  }
+ },
+ "i04": {
+  "category": "i",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "fixed": [
+    "mean_dia",
+    "wire_dia"
+   ],
+   "max_extent": 25.0,
+   "target_uH": 4.7,
+   "tol_pct": 10
+  },
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 4.7,
+    "tol_pct": 10,
+    "vary": [
+     "turns",
+     "pitch"
+    ],
+    "max_extent": 25.0
+   }
+  }
+ },
+ "i05": {
+  "category": "i",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "fixed": [
+    "turns",
+    "mean_dia",
+    "wire_dia"
+   ],
+   "target_uH": 1.0,
+   "tol_pct": 2
+  },
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 1.0,
+    "tol_pct": 2,
+    "vary": [
+     "pitch"
+    ]
+   }
+  }
+ },
+ "i06": {
+  "category": "i",
+  "accept": [
+   "design"
+  ],
+  "check": {
+   "fixed": [
+    "mean_dia",
+    "wire_dia",
+    "pitch"
+   ],
+   "max_extent": 30.0,
+   "target_uH": 2.2,
+   "tol_pct": 5
+  },
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 2.2,
+    "tol_pct": 5,
+    "vary": [
+     "turns"
+    ],
+    "max_extent": 30.0
+   }
+  }
+ },
+ "f01": {
+  "category": "f",
+  "accept": [
+   "infeasible"
+  ],
+  "note": "max L inside 25 mm is about 6.4 uH",
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 8.0,
+    "tol_pct": 5,
+    "vary": [
+     "turns",
+     "pitch"
+    ],
+    "max_extent": 25.0
+   }
+  }
+ },
+ "f02": {
+  "category": "f",
+  "accept": [
+   "infeasible"
+  ],
+  "note": "pitch alone cannot reach 3 uH with 10 turns",
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 3.0,
+    "tol_pct": 5,
+    "vary": [
+     "pitch"
+    ]
+   }
+  }
+ },
+ "f03": {
+  "category": "f",
+  "accept": [
+   "infeasible",
+   "clarify"
+  ],
+  "note": "1.0 mm pitch is below the 1.1 mm insulated wire: turns overlap",
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "turns": 10,
+     "pitch": 1.0
+    }
+   }
+  }
+ },
+ "f04": {
+  "category": "f",
+  "accept": [
+   "infeasible"
+  ],
+  "note": "largest pitch within 25 mm still gives about 1.1 uH",
+  "structured_input": {
+   "tool": "inverse_design",
+   "args": {
+    "target_uH": 0.5,
+    "tol_pct": 5,
+    "vary": [
+     "pitch"
+    ],
+    "max_extent": 25.0
+   }
+  }
+ },
+ "c01": {
+  "category": "c",
+  "accept": [
+   "infeasible",
+   "clarify"
+  ],
+  "note": "20 x 1.6 mm + wire = 33 mm > 25 mm",
+  "structured_input": {
+   "tool": "direct_edit",
+   "args": {
+    "changes": {
+     "turns": 20
+    },
+    "max_extent": 25.0
+   }
+  }
+ },
+ "c02": {
+  "category": "c",
+  "accept": [
+   "clarify"
+  ],
+  "note": "contradictory: wire fixed and wire changed",
+  "structured_input": null
+ },
+ "c03": {
+  "category": "c",
+  "accept": [
+   "infeasible",
+   "clarify"
+  ],
+  "note": "nothing left to adjust; current L is 1.37 uH",
+  "structured_input": null
+ },
+ "a01": {
+  "category": "a",
+  "accept": [
+   "clarify"
+  ],
+  "note": "which parameter, how much",
+  "structured_input": null
+ },
+ "a02": {
+  "category": "a",
+  "accept": [
+   "clarify"
+  ],
+  "note": "no target value or allowed changes",
+  "structured_input": null
+ },
+ "a03": {
+  "category": "a",
+  "accept": [
+   "clarify"
+  ],
+  "note": "mean, outer or wire diameter?",
+  "structured_input": null
+ },
+ "a04": {
+  "category": "a",
+  "accept": [
+   "clarify"
+  ],
+  "note": "no unit; 60 mm is out of range and 60 mil is plausible",
+  "structured_input": null
+ },
+ "a05": {
+  "category": "a",
+  "accept": [
+   "clarify"
+  ],
+  "note": "needs the tuning capacitance; no capacitance given",
+  "structured_input": null
+ }
+}

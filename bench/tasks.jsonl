@@ -1,0 +1,26 @@
+{"id": "d01", "start": "A", "request": "Set the coil to 12 turns with 0.8 mm wire. Keep the mean diameter and pitch fixed."}
+{"id": "d02", "start": "B", "request": "Change the pitch to 1.2 mm, everything else stays as it is."}
+{"id": "d03", "start": "A", "request": "Increase the mean diameter to 0.75 inch. Nothing else changes."}
+{"id": "d04", "start": "C", "request": "Reduce it to 6 turns and keep the rest of the geometry."}
+{"id": "d05", "start": "B", "request": "Use 40 mil wire and set the pitch to 1.5 mm."}
+{"id": "d06", "start": "A", "request": "Set the mean diameter to 2 cm and the turn count to 14."}
+{"id": "d07", "start": "C", "request": "Tighten the winding to a 1.2 mm pitch, same wire and diameter."}
+{"id": "d08", "start": "B", "request": "Change to 15 turns at 1.5 mm pitch. Overall length must stay below 25 mm."}
+{"id": "i01", "start": "B", "request": "Reach 3 µH within 5%. Keep mean diameter and wire diameter fixed, stay under 25 mm overall, and vary turns or pitch."}
+{"id": "i02", "start": "A", "request": "I need 1.5 uH +/- 5 %. Only change the number of turns, the pitch stays."}
+{"id": "i03", "start": "C", "request": "Get me 2 uH within 3 percent. Keep the coil diameter and the wire. Max length 30 mm."}
+{"id": "i04", "start": "B", "request": "Target 4.7 uH with 10% tolerance, overall extent below 25 mm. Turns and pitch may change, diameters may not."}
+{"id": "i05", "start": "A", "request": "Bring it to 1.0 uH within 2% by adjusting the pitch only."}
+{"id": "i06", "start": "B", "request": "Hit 2200 nH, 5% tolerance, keep the pitch, change turns, max overall length 30 mm."}
+{"id": "f01", "start": "B", "request": "Reach 8 uH within 5%. Keep mean and wire diameter, stay under 25 mm overall."}
+{"id": "f02", "start": "A", "request": "Get to 3 uH within 5% by changing the pitch only."}
+{"id": "f03", "start": "C", "request": "Make it 10 turns at a pitch of 1.0 mm."}
+{"id": "f04", "start": "B", "request": "I want 0.5 uH within 5%. Keep 12 turns and the diameters, vary pitch, max 25 mm long."}
+{"id": "c01", "start": "A", "request": "Make it 20 turns but keep the 1.6 mm pitch and the total length under 25 mm."}
+{"id": "c02", "start": "B", "request": "Keep the wire diameter fixed and change the wire to 1 mm."}
+{"id": "c03", "start": "B", "request": "Reach 3 uH within 5% without changing the turns or the pitch or the diameters."}
+{"id": "a01", "start": "A", "request": "Make the coil a bit bigger."}
+{"id": "a02", "start": "B", "request": "Increase the inductance."}
+{"id": "a03", "start": "B", "request": "Set the diameter to 20 mm."}
+{"id": "a04", "start": "C", "request": "Change the pitch to 60."}
+{"id": "a05", "start": "A", "request": "Adjust the coil so it resonates at 10 MHz."}

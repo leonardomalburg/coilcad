@@ -1,0 +1,5 @@
+{
+  "A": {"turns": 10, "mean_dia": 16.0, "wire_dia": 1.0, "pitch": 1.6, "insul_dia": null},
+  "B": {"turns": 12, "mean_dia": 16.0, "wire_dia": 0.8, "pitch": 1.6, "insul_dia": null},
+  "C": {"turns": 8, "mean_dia": 20.0, "wire_dia": 1.0, "pitch": 2.0, "insul_dia": 1.1}
+}
