@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.pytest_cache/
+bench/results/*/
+sessions/
+
+/HANDOVER.md
+/coil.png
+/screenshots/
+/examples/out/
+/bench/results/
+.env
+.env.*
+
